@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore ApexPlanet's technical services, ranging from custom web development and AI system integration to cloud engineering and responsive interface design.">
+  <title>Our Services | ApexPlanet</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" id="nav-logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+          <polyline points="2 17 12 22 22 17"></polyline>
+          <polyline points="2 12 12 17 22 12"></polyline>
+        </svg>
+        ApexPlanet
+      </a>
+      
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link active">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="glow-orb glow-orb-primary"></div>
+    <div class="glow-orb glow-orb-secondary"></div>
+    
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tagline">
+          <span></span> Capabilities & Projects
+        </div>
+        <h1 class="hero-title">
+          Engineered for <span class="gradient-text">Impact & Performance</span>
+        </h1>
+        <p class="hero-desc">
+          We construct cloud systems, build custom artificial intelligence interfaces, and write modern web applications with focus on code speed and clean design.
+        </p>
+      </div>
+      
+      <div class="hero-visual">
+        <svg class="interactive-artwork" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g stroke="url(#paint0_linear)" stroke-width="1.5">
+            <path d="M60 200 H340 M200 60 V340" stroke-dasharray="4 4" opacity="0.3"></path>
+            <rect x="90" y="90" width="220" height="220" rx="110" fill="none" stroke-width="1" opacity="0.4"></rect>
+            <rect x="130" y="130" width="140" height="140" rx="12" fill="none" stroke-width="2" stroke-dasharray="10 15"></rect>
+          </g>
+          <circle cx="200" cy="200" r="24" fill="url(#paint0_linear)" filter="url(#glow)"></circle>
+          
+          <circle cx="90" cy="200" r="10" fill="#38ef7d" filter="url(#glow)"></circle>
+          <circle cx="310" cy="200" r="10" fill="#00f2fe" filter="url(#glow)"></circle>
+          <circle cx="200" cy="90" r="7" fill="#7f00ff" filter="url(#glow)"></circle>
+          <circle cx="200" cy="310" r="7" fill="#7f00ff" filter="url(#glow)"></circle>
+          
+          <defs>
+            <linearGradient id="paint0_linear" x1="90" y1="90" x2="310" y2="310" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#00f2fe"></stop>
+              <stop offset="1" stop-color="#7f00ff"></stop>
+            </linearGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="7" result="blur"></feGaussianBlur>
+              <feMerge>
+                <feMergeNode in="blur"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+              </feMerge>
+            </filter>
+          </defs>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-detail-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Deliver</span>
+        <h2 class="section-title">Our Solutions</h2>
+        <p class="section-subtitle">We design bespoke digital services aligned with modern product requirements and solid system architecture standards.</p>
+      </div>
+
+      <div class="services-detailed-grid">
+        <div class="glass-card service-detail-card">
+          <div class="service-detail-icon">
+            <i data-lucide="code-2"></i>
+          </div>
+          <div class="service-detail-info">
+            <h3>Web & Custom Software</h3>
+            <p>We create highly responsive web applications utilizing robust technologies to ensure high availability and swift loading times.</p>
+            <ul class="service-features-list">
+              <li><i data-lucide="check"></i> Responsive Layouts (Mobile first)</li>
+              <li><i data-lucide="check"></i> Next.js & React Architectures</li>
+              <li><i data-lucide="check"></i> Node.js & Go Server Infrastructures</li>
+              <li><i data-lucide="check"></i> Core Web Vitals Optimization</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="glass-card service-detail-card">
+          <div class="service-detail-icon">
+            <i data-lucide="brain"></i>
+          </div>
+          <div class="service-detail-info">
+            <h3>AI System Integration</h3>
+            <p>We connect advanced language model APIs and build intelligent search engines to automate internal business systems.</p>
+            <ul class="service-features-list">
+              <li><i data-lucide="check"></i> Custom LLM Integrations</li>
+              <li><i data-lucide="check"></i> Semantic & Vector Search Setups</li>
+              <li><i data-lucide="check"></i> Intelligent Automation Pipelines</li>
+              <li><i data-lucide="check"></i> Model Evaluation & Fine-tuning</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="glass-card service-detail-card">
+          <div class="service-detail-icon">
+            <i data-lucide="server"></i>
+          </div>
+          <div class="service-detail-info">
+            <h3>Cloud & DevOps Engineering</h3>
+            <p>We design high-security cloud environments, enabling automated deployments, automated testing, and zero-downtime upgrades.</p>
+            <ul class="service-features-list">
+              <li><i data-lucide="check"></i> AWS, Azure & GCP Architectures</li>
+              <li><i data-lucide="check"></i> Containerized Systems (Docker, K8s)</li>
+              <li><i data-lucide="check"></i> Terraform (Infrastructure as Code)</li>
+              <li><i data-lucide="check"></i> Automated CI/CD Deployments</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="glass-card service-detail-card">
+          <div class="service-detail-icon">
+            <i data-lucide="layout"></i>
+          </div>
+          <div class="service-detail-info">
+            <h3>UI/UX Design Systems</h3>
+            <p>We develop high-fidelity user experiences based on sleek visual patterns, structured layouts, and smooth animations.</p>
+            <ul class="service-features-list">
+              <li><i data-lucide="check"></i> Figma Design System Tokens</li>
+              <li><i data-lucide="check"></i> High-Fidelity Interactive Prototypes</li>
+              <li><i data-lucide="check"></i> Layout & Color Alignment audits</li>
+              <li><i data-lucide="check"></i> Micro-interaction UX planning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="portfolio-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Gallery</span>
+        <h2 class="section-title">Selected Projects</h2>
+        <p class="section-subtitle">Explore a selection of systems built by ApexPlanet, combining premium UI layout and micro-interactions.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="gallery-img-placeholder">
+            <div class="gallery-img-bg"></div>
+            <div class="gallery-img-shapes"></div>
+          </div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">AI Integration</span>
+            <h3 class="gallery-title">Aether NLP Engine</h3>
+            <p class="gallery-desc">Semantic search database scaling to millions of customer records with sub-100ms response times.</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-placeholder">
+            <div class="gallery-img-bg" style="background-image: linear-gradient(to right, rgba(0, 242, 254, 0.05) 1px, transparent 1px);"></div>
+            <div class="gallery-img-shapes" style="background: var(--color-accent); animation-duration: 6s;"></div>
+          </div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">Web Platform</span>
+            <h3 class="gallery-title">Veloce Dashboard</h3>
+            <p class="gallery-desc">Financial analytics system featuring real-time charting, micro-animations, and glassmorphic panels.</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-placeholder">
+            <div class="gallery-img-bg"></div>
+            <div class="gallery-img-shapes" style="background: var(--color-secondary); animation-duration: 10s;"></div>
+          </div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">Cloud Migration</span>
+            <h3 class="gallery-title">Titan Infrastructure</h3>
+            <p class="gallery-desc">Migrating legacy retail servers to AWS serverless nodes, lowering maintenance costs by 60%.</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-placeholder">
+            <div class="gallery-img-bg"></div>
+            <div class="gallery-img-shapes"></div>
+          </div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">Design System</span>
+            <h3 class="gallery-title">Nova Component Kit</h3>
+            <p class="gallery-desc">A premium enterprise component package featuring complete accessibility and multi-brand tokens.</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-placeholder">
+            <div class="gallery-img-bg" style="background-image: linear-gradient(to bottom, rgba(127, 0, 255, 0.05) 1px, transparent 1px);"></div>
+            <div class="gallery-img-shapes" style="background: var(--color-accent); animation-duration: 12s;"></div>
+          </div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">Mobile Web</span>
+            <h3 class="gallery-title">Apex Mobile Portal</h3>
+            <p class="gallery-desc">Responsive customer support hub optimized for edge loading speeds on mobile connections.</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-placeholder">
+            <div class="gallery-img-bg"></div>
+            <div class="gallery-img-shapes" style="background: var(--color-primary); animation-duration: 9s;"></div>
+          </div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">DevOps Setup</span>
+            <h3 class="gallery-title">Prism Deploy Hub</h3>
+            <p class="gallery-desc">Containerized CI/CD environment built for microservice isolation and rapid server spins.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-link">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+          ApexPlanet
+        </a>
+        <p class="footer-desc">Building responsive, high-performance static websites and software solutions engineered for growth and aesthetic beauty.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+          <a href="#" class="footer-social-link" aria-label="GitHub"><i data-lucide="github"></i></a>
+          <a href="#" class="footer-social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Services</h4>
+        <ul class="footer-links-list">
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">AI Solutions</a></li>
+          <li><a href="services.html">Cloud Architecture</a></li>
+          <li><a href="services.html">UI/UX Design</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 ApexPlanet. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with the ApexPlanet engineering team. Ask about custom web design, cloud setup, or AI integrations for your business.">
+  <title>Contact Us | ApexPlanet</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" id="nav-logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+          <polyline points="2 17 12 22 22 17"></polyline>
+          <polyline points="2 12 12 17 22 12"></polyline>
+        </svg>
+        ApexPlanet
+      </a>
+      
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="glow-orb glow-orb-primary"></div>
+    <div class="glow-orb glow-orb-secondary"></div>
+    
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tagline">
+          <span></span> Let's Connect
+        </div>
+        <h1 class="hero-title">
+          Let's Build the <span class="gradient-text">Next Evolution</span> of Your Product
+        </h1>
+        <p class="hero-desc">
+          Have an upcoming project, legacy system to migrate, or AI framework to configure? Reach out to our design and engineering squad today.
+        </p>
+      </div>
+      
+      <div class="hero-visual">
+        <svg class="interactive-artwork" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g opacity="0.4">
+            <line x1="80" y1="80" x2="320" y2="320" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"></line>
+            <line x1="320" y1="80" x2="80" y2="320" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"></line>
+            <circle cx="200" cy="200" r="100" stroke="#00f2fe" stroke-width="1" stroke-dasharray="5 5"></circle>
+          </g>
+          <circle cx="200" cy="200" r="12" fill="url(#paint0_linear)" filter="url(#glow)"></circle>
+          
+          <circle cx="80" cy="80" r="8" fill="#38ef7d" filter="url(#glow)"></circle>
+          <circle cx="320" cy="80" r="8" fill="#7f00ff" filter="url(#glow)"></circle>
+          <circle cx="80" cy="320" r="8" fill="#7f00ff" filter="url(#glow)"></circle>
+          <circle cx="320" cy="320" r="8" fill="#00f2fe" filter="url(#glow)"></circle>
+          
+          <defs>
+            <linearGradient id="paint0_linear" x1="80" y1="80" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#00f2fe"></stop>
+              <stop offset="1" stop-color="#7f00ff"></stop>
+            </linearGradient>
+            <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="6" result="blur"></feGaussianBlur>
+              <feMerge>
+                <feMergeNode in="blur"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+              </feMerge>
+            </filter>
+          </defs>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container contact-grid">
+      <div class="contact-info-panel">
+        <div class="section-header" style="text-align: left; margin-bottom: 2rem; max-width: 100%;">
+          <span class="section-tag">Direct Lines</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">Reach out directly via email, phone, or visit our headquarters. We respond to initial inquiries within 24 business hours.</p>
+        </div>
+
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <i data-lucide="mail"></i>
+            </div>
+            <div class="contact-detail-text">
+              <h4>Email Us</h4>
+              <p><a href="mailto:hello@apexplanet.com">hello@apexplanet.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <i data-lucide="phone"></i>
+            </div>
+            <div class="contact-detail-text">
+              <h4>Call Us</h4>
+              <p><a href="tel:+15550192831">+1 (555) 019-2831</a></p>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <i data-lucide="map-pin"></i>
+            </div>
+            <div class="contact-detail-text">
+              <h4>Our HQ</h4>
+              <p>100 Innovation Way, Suite 400, San Francisco, CA</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0864388481486!2d-122.40137268468205!3d37.78917397979289!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085806263bb4933%3A0xe21550c60dfd6db!2sSalesforce%20Tower!5e0!3m2!1sen!2sus!4v1655883838283!5m2!1sen!2sus" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="ApexPlanet SF Headquarters Location">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="glass-card contact-form-card">
+        <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent to the ApexPlanet squad.');">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Sarah Connor" required>
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="sarah@cyberdyne.io" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" id="subject" name="subject" class="form-input" placeholder="New product build or system migration query" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Message Details</label>
+            <textarea id="message" name="message" class="form-textarea" placeholder="Tell us about your system needs, target load time, cloud environment, or custom project outline..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem; width: 100%;">
+            Send Message <i data-lucide="send"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-link">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+          ApexPlanet
+        </a>
+        <p class="footer-desc">Building responsive, high-performance static websites and software solutions engineered for growth and aesthetic beauty.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+          <a href="#" class="footer-social-link" aria-label="GitHub"><i data-lucide="github"></i></a>
+          <a href="#" class="footer-social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Services</h4>
+        <ul class="footer-links-list">
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">AI Solutions</a></li>
+          <li><a href="services.html">Cloud Architecture</a></li>
+          <li><a href="services.html">UI/UX Design</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 ApexPlanet. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

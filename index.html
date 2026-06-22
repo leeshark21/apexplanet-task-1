@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ApexPlanet builds premium responsive websites, cloud-native architectures, and custom AI systems to accelerate your business growth.">
+  <title>ApexPlanet | Next-Gen Digital & Technology Solutions</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" id="nav-logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+          <polyline points="2 17 12 22 22 17"></polyline>
+          <polyline points="2 12 12 17 22 12"></polyline>
+        </svg>
+        ApexPlanet
+      </a>
+      
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="glow-orb glow-orb-primary"></div>
+    <div class="glow-orb glow-orb-secondary"></div>
+    
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tagline">
+          <span></span> Elevating Innovation
+        </div>
+        <h1 class="hero-title">
+          Architecting the <br><span class="gradient-text">Future of Digital</span> Solutions
+        </h1>
+        <p class="hero-desc">
+          We transform complex technology challenges into elegant digital applications. Powering modern companies with custom software development, cloud systems, and AI strategies.
+        </p>
+        <div class="hero-actions">
+          <a href="services.html" class="btn btn-primary">
+            Explore Services <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="contact.html" class="btn btn-secondary">
+            Get In Touch
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <svg class="interactive-artwork" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="200" cy="200" r="160" stroke="url(#paint0_linear)" stroke-width="2" stroke-dasharray="8 8" opacity="0.3"></circle>
+          
+          <circle cx="200" cy="200" r="110" stroke="url(#paint1_linear)" stroke-width="1.5" opacity="0.5"></circle>
+          <circle cx="200" cy="200" r="60" stroke="#00f2fe" stroke-width="3" opacity="0.8" stroke-dasharray="180 50"></circle>
+          
+          <line x1="200" y1="40" x2="200" y2="360" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"></line>
+          <line x1="40" y1="200" x2="360" y2="200" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1"></line>
+          
+          <circle cx="200" cy="40" r="10" fill="#7f00ff" filter="url(#glow)"></circle>
+          <circle cx="200" cy="360" r="8" fill="#38ef7d" filter="url(#glow)"></circle>
+          <circle cx="90" cy="200" r="6" fill="#00f2fe" filter="url(#glow)"></circle>
+          <circle cx="310" cy="200" r="12" fill="url(#paint0_linear)" filter="url(#glow)"></circle>
+          
+          <circle cx="200" cy="200" r="30" fill="url(#paint0_linear)" filter="url(#glow-center)"></circle>
+          
+          <defs>
+            <linearGradient id="paint0_linear" x1="40" y1="40" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#00f2fe"></stop>
+              <stop offset="1" stop-color="#7f00ff"></stop>
+            </linearGradient>
+            <linearGradient id="paint1_linear" x1="90" y1="90" x2="310" y2="310" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#7f00ff"></stop>
+              <stop offset="1" stop-color="#38ef7d"></stop>
+            </linearGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="6" result="blur"></feGaussianBlur>
+              <feMerge>
+                <feMergeNode in="blur"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+              </feMerge>
+            </filter>
+            <filter id="glow-center" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="15" result="blur"></feGaussianBlur>
+              <feMerge>
+                <feMergeNode in="blur"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+              </feMerge>
+            </filter>
+          </defs>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Core Capabilities</span>
+        <h2 class="section-title">Engineered for Excellence</h2>
+        <p class="section-subtitle">We design and develop high-performance software systems leveraging modern technology stacks to give your company a competitive edge.</p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="glass-card feature-card">
+          <div class="feature-icon">
+            <i data-lucide="code-2"></i>
+          </div>
+          <h3>Web & Mobile Systems</h3>
+          <p>Highly scalable, custom architectures built with React, Node.js, and modern APIs. Crafted for maximum speed and beautiful responsive interaction.</p>
+        </div>
+        
+        <div class="glass-card feature-card">
+          <div class="feature-icon">
+            <i data-lucide="cpu"></i>
+          </div>
+          <h3>AI & Intelligent Systems</h3>
+          <p>Integrate language models, computer vision, and machine learning pipelines directly into your operational software to automate tasks and drive insights.</p>
+        </div>
+        
+        <div class="glass-card feature-card">
+          <div class="feature-icon">
+            <i data-lucide="server"></i>
+          </div>
+          <h3>Cloud Infrastructure</h3>
+          <p>Secure, fault-tolerant cloud setups on AWS and Azure, utilizing serverless architectures and CI/CD pipelines for instant, reliable scaling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <div class="stat-number">150+</div>
+        <div class="stat-label">Projects Completed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">99.9%</div>
+        <div class="stat-label">System Uptime</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">40+</div>
+        <div class="stat-label">Partners Worldwide</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Ready to build something extraordinary?</h2>
+        <p>Let's collaborate to solve your most complex engineering challenges and take your technological framework to the apex level.</p>
+        <a href="contact.html" class="btn btn-accent">
+          Get Started Now <i data-lucide="arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-link">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+          ApexPlanet
+        </a>
+        <p class="footer-desc">Building responsive, high-performance static websites and software solutions engineered for growth and aesthetic beauty.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+          <a href="#" class="footer-social-link" aria-label="GitHub"><i data-lucide="github"></i></a>
+          <a href="#" class="footer-social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Services</h4>
+        <ul class="footer-links-list">
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">AI Solutions</a></li>
+          <li><a href="services.html">Cloud Architecture</a></li>
+          <li><a href="services.html">UI/UX Design</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 ApexPlanet. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
